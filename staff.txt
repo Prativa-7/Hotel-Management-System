@@ -1,0 +1,7 @@
+sajeen tandulkar,manager,25,2000,s@12
+Rija Prajapati,chef,19,600,rija#12
+Anil Gupta,Manager,28,1000,anil#12
+Phulmaya Bhandari,Manager,34,9000,Phulmaya#12
+Bishal Patel,manager,28,1000,patel#12
+LBEF Collage,chef,20,2000,LBEF#12
+Queen Newton,chef,20,2000,queen#12

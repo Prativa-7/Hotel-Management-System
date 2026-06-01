@@ -1,0 +1,10 @@
+1. Chicken Burger - 100
+2. Veg Pizza - 90
+3. Fried Rice - 60
+4. Mo:Mo - 80
+5. Sprite - 50
+6. Nodless - 60
+7. Coffee - 30
+8. Deu - 80
+9. sandwitch - 70
+10. tea - 20

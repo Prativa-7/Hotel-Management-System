@@ -1,0 +1,8 @@
+1|cheese|5
+3|milk|10
+4|sugar|7
+5|oil|6
+6|salt|3
+7|sirup|8
+8|butter|2
+9|water|3
